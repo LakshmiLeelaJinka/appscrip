@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Opportunities Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Marked for Markdown rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Trade Opportunities Analyzer</h1>
+            <p>AI-Powered Market Insights for India</p>
+        </header>
+
+        <main>
+            <section class="search-section">
+                <div class="input-group">
+                    <input type="text" id="sectorInput" placeholder="Enter a sector (e.g., Pharmaceuticals, Solar Energy)..." />
+                    <button id="analyzeBtn">Analyze Market</button>
+                </div>
+                <div id="loading" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Gathering intelligence and generating report...</p>
+                </div>
+            </section>
+
+            <section id="resultsSection" class="hidden">
+                <div class="report-header">
+                    <h2 id="reportTitle">Analysis Report</h2>
+                    <button id="downloadBtn" class="secondary-btn">Download .md</button>
+                </div>
+                <div id="reportContent" class="markdown-body"></div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 Trade Opportunities API</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

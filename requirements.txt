@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+google-generativeai
+duckduckgo-search
+python-jose[cryptography]
+passlib[bcrypt]
+slowapi
+python-multipart
+httpx
+markupsafe
+itsdangerous
+python-dotenv
+
